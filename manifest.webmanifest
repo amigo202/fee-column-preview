@@ -1,0 +1,31 @@
+{
+  "name": "The Fee Column",
+  "short_name": "Fee Column",
+  "description": "US dog and cat procedure prices, source by source. Not a quote.",
+  "start_url": "/fee-column-preview/estimate",
+  "scope": "/fee-column-preview/",
+  "display": "standalone",
+  "background_color": "#fbf6f0",
+  "theme_color": "#fbf6f0",
+  "lang": "en-US",
+  "icons": [
+    {
+      "src": "/fee-column-preview/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/fee-column-preview/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/fee-column-preview/icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

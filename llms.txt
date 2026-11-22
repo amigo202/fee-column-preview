@@ -1,0 +1,68 @@
+# The Fee Column
+
+> US dog and cat procedure prices as published sources printed them. Ranges stay side by side. Nothing on this site is averaged into a single typical bill.
+
+This site is a compilation of published US veterinary prices for dogs and cats. It does not average sources. It is not veterinary advice and not a quote.
+
+Data accessed: 2026-11-22
+Machine-readable bundle: https://amigo202.github.io/fee-column-preview/data/bundle.json
+Method: https://amigo202.github.io/fee-column-preview/methodology
+Sources: https://amigo202.github.io/fee-column-preview/sources
+
+## Procedures
+- [FC-01 TPLO for a torn cranial cruciate ligament](https://amigo202.github.io/fee-column-preview/procedures/tplo-dog): Four publishers describe one knee surgery and do not land on the same bill. A national study, a teaching hospital, an insurer guide, and claims averages are different instruments.
+- [FC-02 TPLO in cats](https://amigo202.github.io/fee-column-preview/procedures/tplo-cat): Cats tear cruciate ligaments less often than dogs, and the public price file is thinner. One publisher printed both an average and a range. No teaching-hospital cat fee was found in this pass.
+- [FC-03 Spay surgery for dogs](https://amigo202.github.io/fee-column-preview/procedures/spay-dog): A routine spay is one of the few operations with a national range, a state table, an insurer’s loose band, and a five-year-old shelter budget line. They are not the same product.
+- [FC-04 Neuter surgery for dogs](https://amigo202.github.io/fee-column-preview/procedures/neuter-dog): CareCredit’s national neuter range sits above PetMD’s private-practice band. ASPCA’s older budget line is lower still, and it mixes spay and neuter.
+- [FC-05 Spay surgery for cats](https://amigo202.github.io/fee-column-preview/procedures/spay-cat): A private-hospital cat spay and a shelter spay are different purchases. PetMD prints both. CareCredit prints one national average and no range.
+- [FC-06 Neuter surgery for cats](https://amigo202.github.io/fee-column-preview/procedures/neuter-cat): The public file for a routine cat neuter is a single national average plus an old combined budget line. There is no second clinic range we could verify, so this page stays thin on purpose.
+- [FC-07 Dental cleaning for dogs](https://amigo202.github.io/fee-column-preview/procedures/dental-dog): A cleaning without extractions, a specialist cleaning, and an insurer’s dentistry claim are three different bills. CareCredit’s own pages do not even share one average.
+- [FC-08 Dental cleaning for cats](https://amigo202.github.io/fee-column-preview/procedures/dental-cat): Cat cleanings have their own national range. It is not the dog range with a smaller patient. Resorptive lesions, common in cats, turn a cleaning into extractions.
+- [FC-09 Tooth extraction](https://amigo202.github.io/fee-column-preview/procedures/tooth-extraction): Per tooth, CareCredit’s simple dog extraction is $62–$142. PetMD’s dental specialist puts extraction at $500–$2,500 a tooth. The gap is the story.
+- [FC-10 Foreign body and intestinal blockage surgery](https://amigo202.github.io/fee-column-preview/procedures/foreign-body): CareCredit prints $4,383 and $2,217 for dog blockage surgery under two different labels. Lemonade prints two more bands. None of these are averaged.
+- [FC-11 Cystotomy for bladder stones](https://amigo202.github.io/fee-column-preview/procedures/cystotomy): Opening the bladder to remove stones is not the same bill as unblocking a male cat. Dog figures here come from a national average and from Lemonade’s surgery table, and they only partly overlap.
+- [FC-12 Mass and lipoma removal](https://amigo202.github.io/fee-column-preview/procedures/mass-removal): A small fatty tumor under the skin and a mass that needs wide margins are not one price. The sources that name them do not pretend they are.
+- [FC-13 Cherry eye surgery](https://amigo202.github.io/fee-column-preview/procedures/cherry-eye): A national study puts cherry eye surgery at $431–$991, average $544. A veterinary publisher says a specialist can charge $2,000 or more per eye. The study never says “per eye.”
+- [FC-14 Entropion repair](https://amigo202.github.io/fee-column-preview/procedures/entropion): Two publishers price eyelid surgery, and one of them may be describing an old fee. CareCredit discusses entropion and does not print a surgery price. That absence is noted, not filled.
+- [FC-15 Pyometra surgery](https://amigo202.github.io/fee-column-preview/procedures/pyometra): An infected uterus is an emergency spay on a sick patient. CareCredit’s dog average is $1,218. Lemonade’s all-in band starts at $1,500 and does not stop at $5,000. The baskets differ.
+- [FC-16 Femoral head ostectomy and hip dysplasia surgery](https://amigo202.github.io/fee-column-preview/procedures/fho): The national file we could verify is the FHO, not a total hip replacement. CareCredit printed other hip operations with a footnote we could not see, so those ranges are left out.
+- [FC-17 Urinary blockage in cats](https://amigo202.github.io/fee-column-preview/procedures/urinary-cat): A male cat who strains and produces no urine is an emergency. The public price most often quoted is an insurer table that never names the species. This page says so.
+- [FC-18 Emergency vet exam](https://amigo202.github.io/fee-column-preview/procedures/emergency-exam): The exam fee is not the visit. CareCredit prices the exam. Lemonade prices the exam and, separately, the whole visit. Mixing them is how a $150 emergency becomes a $1,500 surprise.
+
+## Publishers
+- CareCredit (Synchrony). Veterinary Exam and Procedure Costs. https://www.carecredit.com/vetmed/costs/ Accessed 2026-11-22.
+- CareCredit (Synchrony). How Much Does CCL (ACL) Surgery for Dogs Cost?. https://www.carecredit.com/well-u/pet-care/dog-acl-surgery-cost/ Accessed 2026-11-22.
+- CareCredit (Synchrony). 7 Top Costs for Cat Owners and Tips to Budget for Them. https://www.carecredit.com/well-u/pet-care/biggest-cost-cat-owners/ Accessed 2026-11-22.
+- CareCredit (Synchrony). Dog Spay and Neuter Cost and Procedure Guide. https://www.carecredit.com/well-u/pet-care/dog-spay-neuter-cost/ Accessed 2026-11-22.
+- CareCredit (Synchrony). How Much Does Cat or Dog Teeth Cleaning Cost?. https://www.carecredit.com/well-u/pet-care/cat-and-dog-teeth-cleaning-cost-and-financing/ Accessed 2026-11-22.
+- CareCredit (Synchrony). How Much Does an Emergency Vet Visit Cost?. https://www.carecredit.com/well-u/pet-care/emergency-vet-visit-cost-and-veterinary-financing/ Accessed 2026-11-22.
+- CareCredit (Synchrony). Intestinal Blockage Surgery Cost for Dogs and Cats. https://www.carecredit.com/well-u/pet-care/cat-and-dog-intestinal-blockage-surgery-cost-and-financing/ Accessed 2026-11-22.
+- CareCredit (Synchrony). Cherry Eye Surgery Cost and Procedure Guide. https://www.carecredit.com/well-u/pet-care/cherry-eye-surgery-cost-and-cherry-eye-surgery-financing/ Accessed 2026-11-22.
+- CareCredit (Synchrony). Dog Hip Dysplasia Surgery Cost and Procedure Guide. https://www.carecredit.com/well-u/pet-care/dog-hip-dysplasia-surgery-cost-financing/ Accessed 2026-11-22.
+- CareCredit (Synchrony). Dog Teeth Extraction Cost and Procedure Guide. https://www.carecredit.com/well-u/pet-care/dog-tooth-extraction-cost/ Accessed 2026-11-22.
+- CareCredit (Synchrony). Dog Lipoma Removal Cost and Procedure Guide. https://www.carecredit.com/well-u/pet-care/lipoma-removal-cost/ Accessed 2026-11-22.
+- ASPCA. Cutting Pet Care Costs. https://www.aspca.org/pet-care/general-pet-care/cutting-pet-care-costs Accessed 2026-11-22.
+- ASPCA. Low-Cost Spay/Neuter Programs. https://www.aspca.org/pet-care/general-pet-care/low-cost-spayneuter-programs Accessed 2026-11-22.
+- University of Missouri Veterinary Health Center. Cranial Cruciate Ligament Disease and the Tibial Plateau Leveling Osteotomy (TPLO). https://vhc.missouri.edu/wp-content/uploads/2023/08/MU-TPLO-Handout2023.pdf Accessed 2026-11-22.
+- Lemonade. Dog Surgery 101: Costs, Care, & More. https://www.lemonade.com/pet/dog-costs/dog-surgery-cost/ Accessed 2026-11-22.
+- Lemonade. Understanding the Costs of TPLO Surgery for Dogs. https://www.lemonade.com/pet/dog-costs/tplo-surgery-dog-cost/ Accessed 2026-11-22.
+- Lemonade. Does Pet Insurance Cover Emergency Visits?. https://www.lemonade.com/pet/insurance-guide/does-pet-insurance-cover-emergency-visits/ Accessed 2026-11-22.
+- Lemonade. What Are the Signs of Pyometra in Dogs and How Is It Treated?. https://www.lemonade.com/pet/dog-health/dog-conditions/pyometra-in-dogs/ Accessed 2026-11-22.
+- PetMD. Dog Neutering: Everything You Need To Know. https://www.petmd.com/dog/procedure/dog-neutering-everything-you-need-know Accessed 2026-11-22.
+- PetMD. How Much Does Dog Teeth Cleaning Cost?. https://www.petmd.com/dog/care/how-much-does-dog-teeth-cleaning-cost Accessed 2026-11-22.
+- PetMD. How Much Does It Cost to Spay a Cat?. https://www.petmd.com/cat/general-health/how-much-does-it-cost-to-spay-a-cat Accessed 2026-11-22.
+- PetMD. Pyometra in Cats: What Is It and How Do Vets Treat It?. https://www.petmd.com/cat/conditions/reproductive/pyometra-cats-what-it-and-how-do-vets-treat-it Accessed 2026-11-22.
+- PetMD. Pyometra in Dogs. https://www.petmd.com/dog/conditions/reproductive/pyometra-dogs Accessed 2026-11-22.
+- PetMD. Entropion in Dogs: Causes, Symptoms, and Treatment. https://www.petmd.com/dog/conditions/eyes/entropion-dogs-causes-symptoms-and-treatment Accessed 2026-11-22.
+- PetMD. Cherry Eye in Dogs. https://www.petmd.com/dog/conditions/eyes/cherry-eye-in-dogs Accessed 2026-11-22.
+- Embrace Pet Insurance. Entropion. https://www.embracepetinsurance.com/health/entropion Accessed 2026-11-22.
+- Embrace Pet Insurance. Embrace Pet Insurance Unveils 2024's Biggest Trends and Records. https://www.embracepetinsurance.com/about-us/press-media/embrace-pet-insurance-unveils-2024s-biggest-trends-and-records Accessed 2026-11-22.
+- Embrace Pet Insurance. What Is the Waiting Period for Orthopedic Conditions?. https://www.embracepetinsurance.com/help/article/what-is-the-waiting-period-for-orthopedic-conditions Accessed 2026-11-22.
+- Trupanion. The Complete Guide to Pet Insurance. https://www.trupanion.com/pet-blog/article/pet-insurance-guide Accessed 2026-11-22.
+- Trupanion. Actual claims & vet cost examples. https://www.trupanion.com/pet-insurance-faq/article/claims-and-vet-cost-examples Accessed 2026-11-22.
+- Trupanion. Specialty Veterinary Care: The Newest Trend in Veterinary Medicine. https://investors.trupanion.com/news/Press-Releases/news-details/2025/Specialty-Veterinary-Care-The-Newest-Trend-in-Veterinary-Medicine--2025-hS5YoT936h/default.aspx Accessed 2026-11-22.
+
+## Rules for reuse
+- Cite the original publisher, not an average computed from this site.
+- State-index illustrations are labeled and are not published prices.
+- Single-publisher files are flagged in the procedure JSON field singleSource.

@@ -28,8 +28,7 @@ Sources: https://amigo202.github.io/fee-column-preview/sources
 - [FC-16 Femoral head ostectomy and hip dysplasia surgery](https://amigo202.github.io/fee-column-preview/procedures/fho): The national file we could verify is the FHO, not a total hip replacement. CareCredit printed other hip operations with a footnote we could not see, so those ranges are left out.
 - [FC-17 Urinary blockage in cats](https://amigo202.github.io/fee-column-preview/procedures/urinary-cat): A male cat who strains and produces no urine is an emergency. The public price most often quoted is an insurer table that never names the species. This page says so.
 - [FC-18 Emergency vet exam](https://amigo202.github.io/fee-column-preview/procedures/emergency-exam): The exam fee is not the visit. CareCredit prices the exam. Lemonade prices the exam and, separately, the whole visit. Mixing them is how a $150 emergency becomes a $1,500 surprise.
-- [FC-19 Gastric dilatation-volvulus (bloat) surgery](https://amigo202.github.io/fee-column-preview/procedures/gdv-dog): PetPlace and Vety both print $1,500 to $7,500 for emergency bloat surgery. Vety adds a plus on that row, and prices a preventive gastropexy as a different operation.
-- [FC-20 Splenectomy (spleen removal)](https://amigo202.github.io/fee-column-preview/procedures/splenectomy-dog): Vety prints an average range of $1,700 to $3,000 and, on a separate row, a $2,300 national average. PetMD prints $1,500 to $9,000 or more. Nothing here is averaged across those pages.
+- [FC-19 Luxating patella surgery](https://amigo202.github.io/fee-column-preview/procedures/luxating-patella-dog): Vety, a Michigan orthopedic clinic, and MetLife each print a per-knee or per-leg band. The bands are not the same, and they are not averaged. No source printed a two-knee total.
 
 ## Publishers
 - CareCredit (Synchrony). Veterinary Exam and Procedure Costs. https://www.carecredit.com/vetmed/costs/ Accessed 2026-11-22.
@@ -63,10 +62,9 @@ Sources: https://amigo202.github.io/fee-column-preview/sources
 - Trupanion. The Complete Guide to Pet Insurance. https://www.trupanion.com/pet-blog/article/pet-insurance-guide Accessed 2026-11-22.
 - Trupanion. Actual claims & vet cost examples. https://www.trupanion.com/pet-insurance-faq/article/claims-and-vet-cost-examples Accessed 2026-11-22.
 - Trupanion. Specialty Veterinary Care: The Newest Trend in Veterinary Medicine. https://investors.trupanion.com/news/Press-Releases/news-details/2025/Specialty-Veterinary-Care-The-Newest-Trend-in-Veterinary-Medicine--2025-hS5YoT936h/default.aspx Accessed 2026-11-22.
-- PetPlace. Gastric Dilatation Volvulus (or Bloat) in Dogs. https://www.petplace.com/article/dogs/diseases-conditions-of-dogs/gastric-dilatation-volvulus-bloat-in-dogs Accessed 2026-11-25.
-- Vety. How Much Does Dog Stomach Flip Surgery Cost? (2026). https://vety.com/costs/dog-stomach-flip-surgery-cost Accessed 2026-11-25.
-- Vety. How Much Does a Dog Splenectomy Cost? (2026). https://vety.com/costs/dog-splenectomy-cost Accessed 2026-11-26.
-- PetMD. Splenectomy in Dogs. https://www.petmd.com/dog/procedure/splenectomy-in-dogs Accessed 2026-11-26.
+- Vety. How Much Does Luxating Patella Dog Surgery Cost? (2026). https://vety.com/costs/luxating-patella-dog-surgery-cost Accessed 2026-11-29.
+- West Michigan Veterinary Orthopedics. Luxating patella surgery. https://wmvetortho.com/services/luxating-patella Accessed 2026-11-29.
+- MetLife Pet Insurance. Luxating Patella in Dogs & Surgery Costs. https://www.metlifepetinsurance.com/blog/pet-health/luxating-patella-in-dogs/ Accessed 2026-11-29.
 
 ## Rules for reuse
 - Cite the original publisher, not an average computed from this site.

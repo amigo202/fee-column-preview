@@ -1,4 +1,4 @@
-const VERSION = "fee-column-2026-11-25";
+const VERSION = "fee-column-2026-11-29";
 const ROOT = new URL("./", self.location);
 const pathOf = (suffix) => new URL(suffix, ROOT).href;
 const PRECACHE = [

@@ -1,0 +1,1 @@
+function e(e){let t=`/fee-column-preview/`.replace(/\/$/,``);if(e===``||e===`/`)return`${t}/`;let n=e.startsWith(`/`)?e:`/${e}`,r=[n.indexOf(`#`),n.indexOf(`?`)].filter(e=>e>=0).sort((e,t)=>e-t)[0]??n.length,i=n.slice(0,r),a=n.slice(r);return i===`/`?`${t}/${a}`:(!/\.[a-z0-9]+$/i.test(i)&&!i.endsWith(`/`)&&(i+=`/`),`${t}${i}${a}`)}export{e as t};

@@ -1,13 +1,13 @@
-const VERSION = "fee-column-2026-11-29";
+const VERSION = "fee-column-2026-12-01";
 const ROOT = new URL("./", self.location);
 const pathOf = (suffix) => new URL(suffix, ROOT).href;
 const PRECACHE = [
   pathOf(""),
-  pathOf("estimate"),
-  pathOf("methodology"),
-  pathOf("procedures"),
-  pathOf("offline"),
-  pathOf("sources"),
+  pathOf("estimate/"),
+  pathOf("methodology/"),
+  pathOf("procedures/"),
+  pathOf("offline/"),
+  pathOf("sources/"),
   pathOf("data/bundle.json"),
   pathOf("manifest.webmanifest"),
   pathOf("favicon.svg"),
@@ -50,7 +50,7 @@ self.addEventListener("fetch", (event) => {
         })
         .catch(async () => {
           const cached = await caches.match(request);
-          return cached || caches.match(pathOf("offline"));
+          return cached || caches.match(pathOf("offline/"));
         }),
     );
     return;

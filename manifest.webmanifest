@@ -2,7 +2,7 @@
   "name": "The Fee Column",
   "short_name": "Fee Column",
   "description": "US dog and cat procedure prices, source by source. Not a quote.",
-  "start_url": "/fee-column-preview/estimate",
+  "start_url": "/fee-column-preview/estimate/",
   "scope": "/fee-column-preview/",
   "display": "standalone",
   "background_color": "#fbf6f0",

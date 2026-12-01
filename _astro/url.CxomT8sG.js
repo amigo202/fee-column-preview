@@ -1,1 +1,0 @@
-function e(e){let t=`/fee-column-preview`.replace(/\/$/,``);return e===``||e===`/`?`${t}/`:e.startsWith(`/`)?`${t}${e}`:`${t}/${e}`}export{e as t};

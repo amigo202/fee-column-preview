@@ -32,6 +32,7 @@ Sources: https://amigo202.github.io/fee-column-preview/sources/
 - [FC-20 Gastric dilatation-volvulus (bloat) surgery](https://amigo202.github.io/fee-column-preview/procedures/gdv-dog/): PetPlace and Vety both print $1,500 to $7,500 for emergency bloat surgery. Vety adds a plus on that row, and prices a preventive gastropexy as a different operation.
 - [FC-21 Splenectomy (spleen removal)](https://amigo202.github.io/fee-column-preview/procedures/splenectomy-dog/): Vety prints an average range of $1,700 to $3,000 and, on a separate row, a $2,300 national average. PetMD prints $1,500 to $9,000 or more. Nothing here is averaged across those pages.
 - [FC-22 IVDD (slipped disc) back surgery](https://amigo202.github.io/fee-column-preview/procedures/ivdd-surgery-dog/): Vety prices the surgery alone at $2,000–$4,000 and all-in treatment at $5,000–$12,000. Two clinics print their own all-in packages, $5,900 and $10,000–$15,000. The baskets are not the same, and they are not averaged.
+- [FC-23 Cataract surgery (phacoemulsification)](https://amigo202.github.io/fee-column-preview/procedures/cataract-surgery-dog/): CareCredit’s national study is per eye. Cornell, Tennessee, and Missouri print one-eye and both-eyes packages that are not the same basket. PetMD prints one range and does not split the eyes. None of these are averaged.
 
 ## Publishers
 - CareCredit (Synchrony). Veterinary Exam and Procedure Costs. https://www.carecredit.com/vetmed/costs/ Accessed 2026-11-22.
@@ -75,6 +76,11 @@ Sources: https://amigo202.github.io/fee-column-preview/sources/
 - Vety. How Much Does IVDD Surgery Cost For Dogs? (2026). https://vety.com/costs/dog-slipped-disc-surgery-cost Accessed 2026-12-01.
 - Southeast Veterinary Neurology. How Much Does IVDD Surgery Cost for Dogs?. https://sevneurology.com/blog/ivdd-surgery-cost Accessed 2026-12-01.
 - Veterinary Surgery Service. Hemilaminectomy including Rehabilitation. https://www.surgeryvet.com/hemilaminectomy-including-rehabilitation.pml Accessed 2026-12-01.
+- CareCredit (Synchrony). Dog Cataract Surgery Cost and Procedure Guide. https://www.carecredit.com/well-u/pet-care/dog-cataract-surgery-cost/ Accessed 2026-12-02.
+- Cornell University Hospital for Animals. Ophthalmology: Cataract Surgery for Dogs. https://www.vet.cornell.edu/hospitals/services/ophthalmology-0 Accessed 2026-12-02.
+- University of Tennessee Veterinary Medical Center. Cataract Pre-Evaluation/Surgery Information and Estimate. https://vetmed.tennessee.edu/wp-content/uploads/sites/4/UTCVM_Cataract_Pre-Referral.pdf Accessed 2026-12-02.
+- University of Missouri Veterinary Health Center. Cataract owner and referring-veterinarian handout. https://vhc.missouri.edu/wp-content/uploads/2025/04/Cataract-Owner-and-RDVM-Handout_April2025.pdf Accessed 2026-12-02.
+- PetMD. Cataract Surgery for Dogs: Everything You Need To Know. https://www.petmd.com/dog/procedure/cataract-surgery-for-dogs Accessed 2026-12-02.
 
 ## Rules for reuse
 - Cite the original publisher, not an average computed from this site.
